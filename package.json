@@ -1,0 +1,11 @@
+{
+    "name": "ai-assistant",
+    "version": "2.1.0",
+    "description": "Hydro AI 助手：厂家固定、角色写死、不提供模型选择。聊天走智谱 GLM（免费 glm-4-flash），建题走 DeepSeek 官方 API。管理员只需填 2 个 Key。",
+    "main": "index.ts",
+    "author": "cqzym1985",
+    "license": "AGPL-3.0",
+    "engines": {
+        "hydrooj": ">=5.0.0-alpha.1"
+    }
+}
